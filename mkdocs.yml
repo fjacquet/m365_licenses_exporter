@@ -44,6 +44,7 @@ markdown_extensions:
   - attr_list
 
 nav:
+  - Home: index.md
   - Metrics Reference: metrics.md
   - Deployment:
       - Docker: deployment/docker.md
